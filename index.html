@@ -4,135 +4,146 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cafetería El Rincón Ecuatoriano</title>
-    <!-- Integrante 1: Jordy Velasco - Poner el link de Bootstrap y crear el style.css (colores, letra, sombras, bordes y una media query para celular) -->
+    <!-- bootstrap y hoja de estilos -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Integrante 1: Jordy Velasco - Darle diseño al título de arriba (color, centrado y espacios) -->
-    <header>
-        <h1>Cafetería El Rincón Ecuatoriano</h1>
+    <!-- parte de arriba -->
+    <header class="encabezado text-center p-3">
+        <div class="container">
+            <h1>Cafetería El Rincón Ecuatoriano</h1>
+        </div>
     </header>
 
-    <!-- Integrante 1: Jordy Velasco - Cambiar el menú por un navbar de Bootstrap para que se acomode bien en celular -->
-    <nav>
-        <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#quienes-somos">Quiénes Somos</a></li>
-            <li><a href="#servicios">Servicios o Productos</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
+    <!-- menu de bootstrap para compu y celular -->
+    <nav class="navbar navbar-expand-lg navbar-dark menu-principal">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">El Rincón Ecuatoriano</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios o Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
     </nav>
 
-    <main>
-        <!-- Integrante 1: Jordy Velasco - Mejorar inicio con colores, espacios (p-3, m-3), centrado y botones (btn) -->
-        <section id="inicio">
+    <main class="container">
+        <!-- seccion de inicio -->
+        <section id="inicio" class="inicio-caja text-center p-3 m-3">
             <h2>Inicio</h2>
             <p>Bienvenidos a Cafetería El Rincón Ecuatoriano, un lugar creado para mantener viva la costumbre de disfrutar un buen cafecito caliente a cualquier hora del día, ya sea en el desayuno antes de ir a estudiar o trabajar, o en la tarde para conversar con amigos y familia.</p>
             <p>Trabajamos con café cultivado en distintas zonas del Ecuador y lo acompañamos con bocaditos tradicionales de nuestra tierra, como humitas, empanadas de viento, bolones y pan de yuca recién hecho.</p>
+            <div class="m-3">
+                <a href="#servicios" class="btn btn-cafe m-2">Ver productos</a>
+                <a href="#contacto" class="btn btn-outline-light m-2">Contacto</a>
+            </div>
         </section>
-        
+
         <!-- Integrante 2: Jennifer Saltos - Poner el texto y la foto en columnas (row y col) y usar img-fluid en la imagen para que no se salga -->
         <section id="quienes-somos">
             <h2>Quiénes Somos</h2>
-        <p>
-            En Cafetería El Rincón Ecuatoriano nacimos con el propósito de rescatar y compartir la riqueza gastronómica y cafetalera de nuestro país en un espacio acogedor para familias, estudiantes y amantes del buen café. Seleccionamos granos de altura cultivados de manera sostenible por pequeños productores de Loja, Zaruma y Manabí, tostados artesanalmente para conservar su aroma y sabor característico. Además de nuestras bebidas calientes y frías, preparamos cada mañana recetas tradicionales como humitas, bolones de verde, empanadas de viento y tigrillo recién hecho. Creemos en el trato cercano, el comercio justo y la calidad en cada taza que servimos a nuestra comunidad.
-        </p>
-        <img src="img/quienes-somos.jpg.jpeg" alt="Interior acogedor y preparación de café artesanal en Cafetería El Rincón Ecuatoriano" width="400">
-
+            <p>
+                En Cafetería El Rincón Ecuatoriano nacimos con el propósito de rescatar y compartir la riqueza gastronómica y cafetalera de nuestro país en un espacio acogedor para familias, estudiantes y amantes del buen café. Seleccionamos granos de altura cultivados de manera sostenible por pequeños productores de Loja, Zaruma y Manabí, tostados artesanalmente para conservar su aroma y sabor característico. Además de nuestras bebidas calientes y frías, preparamos cada mañana recetas tradicionales como humitas, bolones de verde, empanadas de viento y tigrillo recién hecho. Creemos en el trato cercano, el comercio justo y la calidad en cada taza que servimos a nuestra comunidad.
+            </p>
+            <img src="img/quienes-somos.jpg.jpeg" alt="Interior acogedor y preparación de café artesanal en Cafetería El Rincón Ecuatoriano" width="400">
         </section>
 
         <!-- Integrante 2: Jennifer Saltos - Pasar los productos y el combo destacado a tarjetas (card) de Bootstrap y agregar su diseño en style.css -->
         <section id="servicios">
             <h2>Servicios o Productos</h2>
-        <ul>
-            <li><strong>Café de especialidad:</strong> Espresso, americano, capuchino, mocaccino y filtrado en métodos artesanales.</li>
-            <li><strong>Desayunos y bocaditos típicos:</strong> Bolón mixto, tigrillo, humitas, quimbolitos y empanadas de viento con azúcar.</li>
-            <li><strong>Repostería artesanal:</strong> Tortas de chocolate ecuatoriano, cheesecake de maracuyá y galletas recién horneadas.</li>
-            <li><strong>Servicio para llevar y eventos:</strong> Pedidos rápidos para oficina y catering de coffee break para reuniones.</li>
-        </ul>
+            <ul>
+                <li><strong>Café de especialidad:</strong> Espresso, americano, capuchino, mocaccino y filtrado en métodos artesanales.</li>
+                <li><strong>Desayunos y bocaditos típicos:</strong> Bolón mixto, tigrillo, humitas, quimbolitos y empanadas de viento con azúcar.</li>
+                <li><strong>Repostería artesanal:</strong> Tortas de chocolate ecuatoriano, cheesecake de maracuyá y galletas recién horneadas.</li>
+                <li><strong>Servicio para llevar y eventos:</strong> Pedidos rápidos para oficina y catering de coffee break para reuniones.</li>
+            </ul>
 
-        <article>
-            <h3>Producto Destacado: Combo Desayuno Montubio</h3>
-            <p>
-                Disfruta de nuestro plato estrella de la casa: tigrillo tradicional acompañado de huevo frito, queso fresco manabita, chicharrón crocante y una taza de café pasado de Zaruma recién filtrado. Ideal para empezar la mañana con toda la energía y el auténtico sabor del Ecuador.
-            </p>
-        </article>
+            <article>
+                <h3>Producto Destacado: Combo Desayuno Montubio</h3>
+                <p>
+                    Disfruta de nuestro plato estrella de la casa: tigrillo tradicional acompañado de huevo frito, queso fresco manabita, chicharrón crocante y una taza de café pasado de Zaruma recién filtrado. Ideal para empezar la mañana con toda la energía y el auténtico sabor del Ecuador.
+                </p>
+            </article>
         </section>
 
-     
-       <!-- Integrante 3: Danna López - Hacer el formulario (nombre, correo, asunto y mensaje con form-control), poner botones para correo, redes y ubicación, y cuadrar el video para que se vea bien en celular -->
-       <section id="contacto">
-    <h2>Contáctanos</h2>
+        <!-- Integrante 3: Danna López - Hacer el formulario (nombre, correo, asunto y mensaje con form-control), poner botones para correo, redes y ubicación, y cuadrar el video para que se vea bien en celular -->
+        <section id="contacto">
+            <h2>Contáctanos</h2>
 
-    <p>Visítanos y disfruta del auténtico sabor del café ecuatoriano.</p>
+            <p>Visítanos y disfruta del auténtico sabor del café ecuatoriano.</p>
 
-    <p><strong>Correo electrónico:</strong>
-        <a href="mailto:contacto@rinconecuatoriano.example">
-            contacto@rinconecuatoriano.example
-        </a>
-    </p>
+            <p><strong>Correo electrónico:</strong>
+                <a href="mailto:contacto@rinconecuatoriano.example">
+                    contacto@rinconecuatoriano.example
+                </a>
+            </p>
 
-    <p><strong>Teléfono:</strong> 09XXXXXXXX</p>
+            <p><strong>Teléfono:</strong> 09XXXXXXXX</p>
 
-    <p><strong>Dirección:</strong> Guayaquil, Ecuador.</p>
+            <p><strong>Dirección:</strong> Guayaquil, Ecuador.</p>
 
-    <h3>Síguenos en nuestras redes sociales</h3>
+            <h3>Síguenos en nuestras redes sociales</h3>
 
-    <ul>
-        <li>
-            <a href="https://www.facebook.com/" target="_blank">
-                Facebook
-            </a>
-        </li>
-        <li>
-            <a href="https://www.instagram.com/" target="_blank">
-                Instagram
-            </a>
-        </li>
-        <li>
-            <a href="https://www.tiktok.com/" target="_blank">
-                TikTok
-            </a>
-        </li>
-    </ul>
+            <ul>
+                <li>
+                    <a href="https://www.facebook.com/" target="_blank">
+                        Facebook
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com/" target="_blank">
+                        Instagram
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.tiktok.com/" target="_blank">
+                        TikTok
+                    </a>
+                </li>
+            </ul>
 
-    <h3>Conoce el café ecuatoriano</h3>
+            <h3>Conoce el café ecuatoriano</h3>
 
-    <iframe
-        width="560"
-        height="315"
-        src="https://www.youtube.com/embed/1xOzEllTR30"
-        title="Así se produce el café ecuatoriano"
-        allowfullscreen>
-    </iframe>
-</section>
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/1xOzEllTR30"
+                title="Así se produce el café ecuatoriano"
+                allowfullscreen>
+            </iframe>
+        </section>
 
-    
         <!-- Integrante 3: Danna López - Ordenar los horarios y promociones con columnas y espacios (p-3, m-3) y agregar su diseño en style.css -->
         <aside>
-    <h2>Horarios de atención</h2>
-    <ul>
-        <li>Lunes a viernes: 07:00 - 20:00</li>
-        <li>Sábados: 08:00 - 21:00</li>
-        <li>Domingos: 08:00 - 18:00</li>
-    </ul>
+            <h2>Horarios de atención</h2>
+            <ul>
+                <li>Lunes a viernes: 07:00 - 20:00</li>
+                <li>Sábados: 08:00 - 21:00</li>
+                <li>Domingos: 08:00 - 18:00</li>
+            </ul>
 
-    <h2>Promociones especiales</h2>
-    <ul>
-        <li>Lunes: 2x1 en café americano.</li>
-        <li>Miércoles: 15% de descuento en postres.</li>
-        <li>Viernes: Café y humita por $2,50.</li>
-        <li>Domingos: 10% de descuento en desayunos familiares.</li>
-    </ul>
+            <h2>Promociones especiales</h2>
+            <ul>
+                <li>Lunes: 2x1 en café americano.</li>
+                <li>Miércoles: 15% de descuento en postres.</li>
+                <li>Viernes: Café y humita por $2,50.</li>
+                <li>Domingos: 10% de descuento en desayunos familiares.</li>
+            </ul>
 
-    <p><strong>¡Disfruta los sabores tradicionales del Ecuador!</strong></p>
-</aside>
-        
+            <p><strong>¡Disfruta los sabores tradicionales del Ecuador!</strong></p>
+        </aside>
     </main>
 
-    
-<!-- Integrante 2: Jennifer Saltos - Darle diseño al footer (color, centrado y espacios) y agregarlo en style.css -->
-<footer>
+    <!-- Integrante 2: Jennifer Saltos - Darle diseño al footer (color, centrado y espacios) y agregarlo en style.css -->
+    <footer>
         <p><strong>Integrantes del grupo:</strong></p>
         <ul>
             <li>VELASCO FERNANDEZ JORDY BRAD</li>
@@ -144,6 +155,7 @@
         <p>&copy; 2026 – Cafetería El Rincón Ecuatoriano</p>
     </footer>
 
-    <!-- Integrante 1: Jordy Velasco - Poner el script de Bootstrap para que abra el menú en celular y al final activar GitHub Pages -->
+    <!-- script de bootstrap para que abra el menu en celular -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

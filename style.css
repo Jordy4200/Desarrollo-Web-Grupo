@@ -1,0 +1,85 @@
+/* colores y letra general de la pagina */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: #f5efe6;
+    color: #2f2622;
+}
+
+/* parte de arriba */
+.encabezado {
+    background-color: #4e342e;
+    color: #ffffff;
+}
+
+.encabezado h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+/* menu */
+.menu-principal {
+    background-color: #3e2723;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* seccion de inicio */
+.inicio-caja {
+    background: linear-gradient(to right, #5d4037, #795548);
+    color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* boton de inicio */
+.btn-cafe {
+    background-color: #c89b6c;
+    color: #211a17;
+    border: none;
+    border-radius: 8px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-cafe:hover {
+    background-color: #b08354;
+    color: #211a17;
+    transform: scale(1.05);
+}
+
+/* titulos de cada seccion */
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    color: #4e342e;
+    border-bottom: 2px solid #d7ccc8;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.inicio-caja h2 {
+    color: #ffffff;
+    border-bottom: none;
+}
+
+/* Jennifer: aqui pon tus estilos de quienes somos, tarjetas y footer */
+
+
+/* Danna: aqui pon tus estilos de contacto, formulario, video y aside */
+
+
+/* para que se acomode bien en celular */
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    .encabezado h1 {
+        font-size: 1.4rem;
+    }
+
+    section h2 {
+        font-size: 1.25rem;
+    }
+}
