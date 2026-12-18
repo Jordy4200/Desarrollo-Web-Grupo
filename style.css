@@ -64,7 +64,66 @@ section h2 {
 }
 
 /* Jennifer: aqui pon tus estilos de quienes somos, tarjetas y footer */
+#quienes-somos,
+#servicios {
+    background-color: #fffaf2;
+    border: 1px solid #e6d5c1;
+    border-radius: 12px;
+    box-shadow: 0 0.25rem 0.75rem rgba(44, 30, 22, 0.08);
+}
 
+#quienes-somos h2,
+#servicios h2 {
+    color: #5c3419;
+    border-bottom: 2px solid #c68b59;
+    padding-bottom: 0.35rem;
+}
+
+.card-servicio {
+    background-color: #ffffff;
+    border: 1px solid #dec8ae;
+    border-radius: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-servicio .card-title {
+    color: #6f3e1d;
+}
+
+.card-servicio:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1rem rgba(44, 30, 22, 0.14);
+}
+
+.card-destacado {
+    background-color: #f7e3c4;
+    border: 2px solid #b87936;
+    border-radius: 12px;
+    color: #2c1e16;
+}
+
+.card-destacado .card-title {
+    color: #5c2d0c;
+}
+
+.footer-cafeteria {
+    background-color: #2b1a12;
+    color: #fdf6ec;
+    border-top: 4px solid #c68b59;
+}
+
+@media (max-width: 576px) {
+    #quienes-somos,
+    #servicios {
+        margin: 0.75rem 0.25rem;
+        padding: 1rem;
+    }
+
+    .footer-cafeteria {
+        padding: 1.5rem 0.75rem;
+        font-size: 0.92rem;
+    }
+}
 
 /* Danna: aqui pon tus estilos de contacto, formulario, video y aside */
 

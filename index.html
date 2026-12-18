@@ -48,29 +48,65 @@
         </section>
 
         <!-- Integrante 2: Jennifer Saltos - Poner el texto y la foto en columnas (row y col) y usar img-fluid en la imagen para que no se salga -->
-        <section id="quienes-somos">
-            <h2>Quiénes Somos</h2>
-            <p>
-                En Cafetería El Rincón Ecuatoriano nacimos con el propósito de rescatar y compartir la riqueza gastronómica y cafetalera de nuestro país en un espacio acogedor para familias, estudiantes y amantes del buen café. Seleccionamos granos de altura cultivados de manera sostenible por pequeños productores de Loja, Zaruma y Manabí, tostados artesanalmente para conservar su aroma y sabor característico. Además de nuestras bebidas calientes y frías, preparamos cada mañana recetas tradicionales como humitas, bolones de verde, empanadas de viento y tigrillo recién hecho. Creemos en el trato cercano, el comercio justo y la calidad en cada taza que servimos a nuestra comunidad.
-            </p>
-            <img src="img/quienes-somos.jpg.jpeg" alt="Interior acogedor y preparación de café artesanal en Cafetería El Rincón Ecuatoriano" width="400">
+        <section id="quienes-somos" class="p-3 m-3">
+            <h2 class="mb-3">Quiénes Somos</h2>
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-md-7">
+                    <p class="mb-0">
+                        En Cafetería El Rincón Ecuatoriano nacimos con el propósito de rescatar y compartir la riqueza gastronómica y cafetalera de nuestro país en un espacio acogedor para familias, estudiantes y amantes del buen café. Seleccionamos granos de altura cultivados de manera sostenible por pequeños productores de Loja, Zaruma y Manabí, tostados artesanalmente para conservar su aroma y sabor característico. Además de nuestras bebidas calientes y frías, preparamos cada mañana recetas tradicionales como humitas, bolones de verde, empanadas de viento y tigrillo recién hecho. Creemos en el trato cercano, el comercio justo y la calidad en cada taza que servimos a nuestra comunidad.
+                    </p>
+                </div>
+                <div class="col-12 col-md-5 text-center">
+                    <img src="img/quienes-somos.jpg.jpeg" alt="Interior acogedor y preparación de café artesanal en Cafetería El Rincón Ecuatoriano" class="img-fluid rounded shadow-sm">
+                </div>
+            </div>
         </section>
 
         <!-- Integrante 2: Jennifer Saltos - Pasar los productos y el combo destacado a tarjetas (card) de Bootstrap y agregar su diseño en style.css -->
-        <section id="servicios">
-            <h2>Servicios o Productos</h2>
-            <ul>
-                <li><strong>Café de especialidad:</strong> Espresso, americano, capuchino, mocaccino y filtrado en métodos artesanales.</li>
-                <li><strong>Desayunos y bocaditos típicos:</strong> Bolón mixto, tigrillo, humitas, quimbolitos y empanadas de viento con azúcar.</li>
-                <li><strong>Repostería artesanal:</strong> Tortas de chocolate ecuatoriano, cheesecake de maracuyá y galletas recién horneadas.</li>
-                <li><strong>Servicio para llevar y eventos:</strong> Pedidos rápidos para oficina y catering de coffee break para reuniones.</li>
-            </ul>
+        <section id="servicios" class="p-3 m-3">
+            <h2 class="mb-3">Servicios o Productos</h2>
+            <div class="row row-cols-1 row-cols-md-2 g-4 mb-4">
+                <div class="col">
+                    <div class="card h-100 card-servicio">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Café de especialidad</h3>
+                            <p class="card-text">Espresso, americano, capuchino, mocaccino y filtrado en métodos artesanales.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 card-servicio">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Desayunos y bocaditos típicos</h3>
+                            <p class="card-text">Bolón mixto, tigrillo, humitas, quimbolitos y empanadas de viento con azúcar.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 card-servicio">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Repostería artesanal</h3>
+                            <p class="card-text">Tortas de chocolate ecuatoriano, cheesecake de maracuyá y galletas recién horneadas.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 card-servicio">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Servicio para llevar y eventos</h3>
+                            <p class="card-text">Pedidos rápidos para oficina y catering de coffee break para reuniones.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-            <article>
-                <h3>Producto Destacado: Combo Desayuno Montubio</h3>
-                <p>
-                    Disfruta de nuestro plato estrella de la casa: tigrillo tradicional acompañado de huevo frito, queso fresco manabita, chicharrón crocante y una taza de café pasado de Zaruma recién filtrado. Ideal para empezar la mañana con toda la energía y el auténtico sabor del Ecuador.
-                </p>
+            <article class="card card-destacado p-3">
+                <div class="card-body">
+                    <h3 class="h5 card-title">Producto Destacado: Combo Desayuno Montubio</h3>
+                    <p class="card-text mb-0">
+                        Disfruta de nuestro plato estrella de la casa: tigrillo tradicional acompañado de huevo frito, queso fresco manabita, chicharrón crocante y una taza de café pasado de Zaruma recién filtrado. Ideal para empezar la mañana con toda la energía y el auténtico sabor del Ecuador.
+                    </p>
+                </div>
             </article>
         </section>
 
@@ -143,16 +179,18 @@
     </main>
 
     <!-- Integrante 2: Jennifer Saltos - Darle diseño al footer (color, centrado y espacios) y agregarlo en style.css -->
-    <footer>
-        <p><strong>Integrantes del grupo:</strong></p>
-        <ul>
-            <li>VELASCO FERNANDEZ JORDY BRAD</li>
-            <li>JENNIFER JAZMIN SALTOS VEGA</li>
-            <li>LOPEZ LEAL DANNA MERCEDES</li>
-        </ul>
-        <p><strong>Carrera:</strong> Tecnologías de la Información – Cuarto Semestre</p>
-        <p><strong>Asignatura:</strong> Desarrollo de Aplicaciones Web</p>
-        <p>&copy; 2026 – Cafetería El Rincón Ecuatoriano</p>
+   <footer class="footer-cafeteria text-center p-4 mt-4">
+        <div class="container">
+            <p class="mb-2"><strong>Integrantes del grupo:</strong></p>
+            <ul class="list-unstyled mb-3">
+                <li>VELASCO FERNANDEZ JORDY BRAD</li>
+                <li>JENNIFER JAZMIN SALTOS VEGA</li>
+                <li>LOPEZ LEAL DANNA MERCEDES</li>
+            </ul>
+            <p class="mb-1"><strong>Carrera:</strong> Tecnologías de la Información – Cuarto Semestre</p>
+            <p class="mb-1"><strong>Asignatura:</strong> Desarrollo de Aplicaciones Web</p>
+            <p class="mb-0">&copy; 2026 – Cafetería El Rincón Ecuatoriano</p>
+        </div>
     </footer>
 
     <!-- script de bootstrap para que abra el menu en celular -->
